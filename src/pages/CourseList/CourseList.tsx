@@ -1,0 +1,1 @@
+export default function CourseList() { return (<div className='p-6'><h1 className='text-xl font-semibold'>Lista de Cursos</h1></div>); }

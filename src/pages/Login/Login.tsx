@@ -1,0 +1,1 @@
+export default function Login() { return (<div className='p-6 text-center'><h1 className='text-2xl font-bold'>Iniciar Sesión</h1><p className='text-gray-600 mt-2'>Accede con tu cuenta corporativa</p></div>); }

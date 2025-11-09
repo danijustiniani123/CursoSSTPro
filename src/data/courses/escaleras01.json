@@ -1,0 +1,36 @@
+{
+  "title": "Escaleras Fijas",
+  "objective": "Aprender las medidas de seguridad al usar escaleras fijas en obra mediante ejemplos visuales y decisiones interactivas.",
+  "duration": "5 min",
+  "screens": [
+    {
+      "id": "screen-01",
+      "type": "video",
+      "title": "Introducción",
+      "video": "/assets/videos/courses/escaleras01/video-01.mp4"
+    },
+    {
+      "id": "screen-02",
+      "type": "interactive",
+      "title": "Conceptos clave",
+      "content": []
+    },
+    {
+      "id": "screen-03",
+      "type": "quiz",
+      "title": "Quiz rápido",
+      "questions": [
+        {
+          "q": "¿Cuál es la regla de los tres puntos de contacto?",
+          "options": ["Dos manos y un pie", "Dos pies y una mano", "Tres puntos de apoyo al mismo tiempo"],
+          "answer": "Tres puntos de apoyo al mismo tiempo"
+        },
+        {
+          "q": "Antes de subir, ¿qué debes revisar?",
+          "options": ["Que esté sucia", "Que la base esté firme", "Inclinación > 45°"],
+          "answer": "Que la base esté firme"
+        }
+      ]
+    }
+  ]
+}

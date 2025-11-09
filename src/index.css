@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Reset agresivo para header y footer */
+header, footer, .header, .footer, nav, .nav {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Reset para todos los elementos dentro del CourseShell */
+div[style*="zIndex: 1000"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Reset para botones */
+button {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Reset específico para botones en tu app */
+.course-shell-button,
+button[class*="course"] {
+  background-image: none !important;
+}
